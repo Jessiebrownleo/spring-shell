@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: shell
+  datasource:
+    url: jdbc:postgresql://localhost:5432/shell
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  main:
+    web-application-type: none
+  shell:
+    interactive:
+      enabled: true
+    script:
+      enabled: true
+server:
+  port: 8080

@@ -1,0 +1,7 @@
+1759461374213:kk
+1759461397457:customer:list
+1759461480880:customer:add --first ben --last 10 --email testing@gmail.com
+1759461488255:customer:list
+1759461610635:exit
+1759461812600:customer:list
+1759461814644:exit
